@@ -1,19 +1,11 @@
-# Cara animada
+# H E R B I E
 
-Un panel negro con dos ojos naranjas y una línea-boca entre ellos. Cambia de
-expresión con transiciones suaves, parpadea, mueve la mirada y reacciona al
-sonido: la boca se anima con las frecuencias que escucha. Se activa con
-**dos aplausos**.
-
-## Instalación
+## Install
 
 ```bash
 python -m venv ~/.venvs/face
 ~/.venvs/face/bin/pip install -e ".[dev]"
 ```
-
-Requiere Python 3.12 o superior. Para escuchar audio hace falta `parec`, que
-viene con PipeWire/PulseAudio.
 
 ## Uso
 

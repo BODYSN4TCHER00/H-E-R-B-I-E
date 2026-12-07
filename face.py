@@ -1,4 +1,4 @@
-#!/home/dangermouse/.venvs/face/bin/python
+#/.venvs/face/bin/python
 """Lanzador: ``./face.py`` equivale a ``python -m cara`` (ver README.md)."""
 import sys
 
