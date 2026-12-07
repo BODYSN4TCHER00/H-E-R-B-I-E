@@ -96,3 +96,14 @@ sustituye `ParecCapture` por otra clase que llame a `on_chunk` con trozos de
 - Ningún archivo pasa de 300 líneas; si crece, se divide por responsabilidad.
 - Cada módulo de `cara/` tiene su prueba en la carpeta equivalente de `tests/`.
 - Estilo con `ruff` (línea de 120 caracteres, imports ordenados).
+
+## Documentación relacionada
+
+| Tema | Documento |
+|---|---|
+| Audio: captura, FFT, ruido de fondo, aplausos, concurrencia | [audio-pipeline.md](audio-pipeline.md) |
+| Poses, expresiones, comportamientos y geometría | [face-model.md](face-model.md) |
+| Dibujo, supermuestreo, trazo a mano alzada, paleta | [rendering.md](rendering.md) |
+| Opciones, teclas, ajustes y constantes | [reference.md](reference.md) |
+| Entorno, pruebas, procedimientos y diagnóstico | [development.md](development.md) |
+| Decisiones de diseño y sus consecuencias | [decisions.md](decisions.md) |

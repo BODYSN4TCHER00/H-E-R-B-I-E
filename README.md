@@ -80,6 +80,20 @@ Las dependencias van de arriba hacia abajo y una prueba lo comprueba. El
 detalle, los flujos de datos y cómo extender el proyecto están en
 [docs/architecture.md](docs/architecture.md).
 
+## Documentación
+
+La documentación técnica está en [docs/](docs/README.md):
+
+| Documento | Contenido |
+|---|---|
+| [architecture.md](docs/architecture.md) | capas, regla de dependencias, flujo de un fotograma |
+| [audio-pipeline.md](docs/audio-pipeline.md) | captura, FFT, ruido de fondo, detector de aplausos |
+| [face-model.md](docs/face-model.md) | poses, expresiones, comportamientos y geometría |
+| [rendering.md](docs/rendering.md) | supermuestreo, trazo a mano alzada, paleta |
+| [reference.md](docs/reference.md) | opciones, teclas, ajustes y constantes |
+| [development.md](docs/development.md) | entorno, pruebas, procedimientos y diagnóstico |
+| [decisions.md](docs/decisions.md) | decisiones de diseño y sus consecuencias |
+
 ## Añadir una expresión
 
 En `cara/core/expressions.py`, agrega una entrada a `EXPRESSIONS`; solo hay
