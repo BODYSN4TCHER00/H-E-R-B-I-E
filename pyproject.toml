@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cara"
+dynamic = ["version"]
+description = "Cara animada de ojos y boca-línea que reacciona al sonido y despierta con dos aplausos."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pygame-ce>=2.5",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["ruff", "mypy"]
+
+[project.scripts]
+cara = "cara.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cara*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "cara.__version__" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+# E/W estilo · F errores · I imports ordenados · N nombres · UP sintaxis moderna
+# B fallos típicos · SIM simplificaciones · C4 comprensiones · D1 docstrings obligatorios
+select = ["E", "W", "F", "I", "N", "UP", "B", "SIM", "C4", "D1"]
+ignore = [
+    "D105", "D107",   # no exigir docstring en métodos mágicos ni en __init__
+    "C408",           # el catálogo de expresiones usa dict(lid=0.2) a propósito: se lee mejor
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D1"]            # las pruebas se describen con sus nombres
+"cara/*/__init__.py" = ["F401"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["cara", "tests"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["cara"]
+
+[[tool.mypy.overrides]]
+module = "pygame.*"
+ignore_missing_imports = true
